@@ -19,8 +19,7 @@ pkgs.mkShell {
   # Development dependencies
   buildInputs = with pkgs; [
     # Core development tools
-    nodejs_24        # Node.js 24.x LTS - matches current environment
-    nodePackages.npm # npm package manager
+    nodejs_24        # Node.js 24.x (includes npm)
     git             # Version control
     
     # Additional useful tools for development
