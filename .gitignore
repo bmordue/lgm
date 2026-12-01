@@ -17,5 +17,6 @@ test-results/
 api/test-results/
 client/test-results/
 
+# local tooling config and caches
 .direnv/
 .qwen/
