@@ -97,38 +97,14 @@ See **[docs/auth.md](docs/auth.md)** for the full deployment topology, nginx con
 
 ## 🛣️ Development Roadmap & Task Tracking
 
-This project uses **git beads** (`bd`) for distributed task management. All planned work is tracked as beads (issues) that persist across sessions and travel with the codebase.
-
-### Task Management Commands
-
-```bash
-# Enter the Nix development environment (bd is auto-installed)
-nix-shell
-
-# See available work (unblocked tasks)
-bd ready
-
-# View issue details
-bd show <id>
-
-# Claim work
-bd update <id> --status in_progress
-
-# Complete work
-bd close <id>
-
-# Sync with git
-bd sync
-```
+Outstanding work is tracked in a simple checklist: **[docs/TASKS.md](docs/TASKS.md)**.
 
 ### Documentation
 
-- **[Task Tracking with Beads](docs/TASK_TRACKING_WITH_BEADS.md)** - Complete guide to using beads for task management
+- **[Outstanding Tasks](docs/TASKS.md)** - Checklist of remaining work
 - **[ROADMAP.md](ROADMAP.md)** - High-level development priorities (historical reference)
-- **[AGENTS.md](AGENTS.md)** - Guide for AI coding agents using beads
+- **[AGENTS.md](AGENTS.md)** - Guide for AI coding agents
 - **[PLAYER_MANAGEMENT_IMPLEMENTATION_PLAN.md](docs/features/PLAYER_MANAGEMENT_IMPLEMENTATION_PLAN.md)** - Detailed feature planning
-
-To see all current planned work, run `bd list` or `bd ready` in the development environment. See [TASK_TRACKING_WITH_BEADS.md](docs/TASK_TRACKING_WITH_BEADS.md) for detailed information about the 22 beads tracking all planned work.
 
 # TODO
 

@@ -17,7 +17,5 @@ test-results/
 api/test-results/
 client/test-results/
 
-# bv (beads viewer) local config and caches
-.bv/
 .direnv/
 .qwen/

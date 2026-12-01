@@ -1,16 +1,12 @@
 # Agent Instructions
 
-This project uses **bd** (beads) for issue tracking. Run `bd onboard` to get started.
+Outstanding work is tracked in a simple Markdown checklist at [`docs/TASKS.md`](docs/TASKS.md).
 
-## Quick Reference
+## Before You Start
 
-```bash
-bd ready              # Find available work
-bd show <id>          # View issue details
-bd update <id> --status in_progress  # Claim work
-bd close <id>         # Complete work
-bd sync               # Sync with git
-```
+- Review [`docs/TASKS.md`](docs/TASKS.md) and pick an unchecked task.
+- Mark it as in progress by note in your working context (do not check it off until the work and its quality gates are complete).
+- When a task is finished, check it off in `docs/TASKS.md` and add any follow-up work as new unchecked items.
 
 ## Landing the Plane (Session Completion)
 
@@ -18,13 +14,12 @@ bd sync               # Sync with git
 
 **MANDATORY WORKFLOW:**
 
-1. **File issues for remaining work** - Create issues for anything that needs follow-up
+1. **File remaining work** - Add unchecked items to `docs/TASKS.md` for anything that needs follow-up
 2. **Run quality gates** (if code changed) - Tests, linters, builds
-3. **Update issue status** - Close finished work, update in-progress items
+3. **Update the checklist** - Check off finished work, leave in-progress items unchecked
 4. **PUSH TO REMOTE** - This is MANDATORY:
    ```bash
    git pull --rebase
-   bd sync
    git push
    git status  # MUST show "up to date with origin"
    ```
@@ -38,33 +33,3 @@ bd sync               # Sync with git
 - NEVER stop before pushing - that leaves work stranded locally
 - NEVER say "ready to push when you are" - YOU must push
 - If push fails, resolve and retry until it succeeds
-
-
-<!-- bv-agent-instructions-v1 -->
-
----
-
-## Beads Workflow Integration
-
-This project uses [beads_viewer](https://github.com/Dicklesworthstone/beads_viewer) for issue tracking. Issues are stored in `.beads/` and tracked in git.
-
-### Additional Commands
-
-```bash
-# View issues (launches TUI - avoid in automated sessions)
-bv
-
-# Additional CLI commands for agents
-bd list --status=open # All open issues
-bd create --title="..." --type=task --priority=2
-bd close <id1> <id2>  # Close multiple issues at once
-bd dep add <issue> <depends-on>  # Add dependencies
-```
-
-### Key Concepts
-
-- **Dependencies**: Issues can block other issues. `bd ready` shows only unblocked work.
-- **Priority**: P0=critical, P1=high, P2=medium, P3=low, P4=backlog (use numbers, not words)
-- **Types**: task, bug, feature, epic, question, docs
-
-<!-- end-bv-agent-instructions -->
