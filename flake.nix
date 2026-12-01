@@ -17,8 +17,7 @@
 
           buildInputs = with pkgs; [
             # Core development tools
-            nodejs_24        # Node.js 24.x LTS
-            nodePackages.npm # npm package manager
+            nodejs_24        # Node.js 24.x (includes npm)
             git             # Version control
             
             # Additional useful tools

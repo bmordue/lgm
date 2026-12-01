@@ -1,7 +1,9 @@
 # Agent Instructions
 
 LGM is a turn-based strategy game with a TypeScript/Express API and a Vue 3
-client. Use the Nix shell for a consistent Node.js 24 environment.
+client.
+Use the Nix shell for a consistent Node.js 24 environment.
+Outstanding work is tracked in a simple Markdown checklist at [`docs/TASKS.md`](docs/TASKS.md).
 
 ## Sources of Truth
 
@@ -20,7 +22,15 @@ existing files instead.
 `Shipped` section and add newly discovered work under `Next` or `Later`. Do not
 introduce a separate issue tracker or generated task files.
 
-## Setup
+- Review [`docs/TASKS.md`](docs/TASKS.md) and pick an unchecked task.
+- Mark it as in progress by note in your working context (do not check it off until the work and its quality gates are complete).
+- When a task is finished, check it off in `docs/TASKS.md` and add any follow-up work as new unchecked items.
+
+## Development Environment
+
+The project expects the Nix shell, which provides Node.js 24, npm, git, curl, and
+jq:
+
 
 ```bash
 nix-shell
@@ -39,13 +49,12 @@ The shell creates a legacy `lib -> api` symlink; the client uses
 
 **MANDATORY WORKFLOW:**
 
-1. **File issues for remaining work** - Create issues for anything that needs follow-up
+1. **File remaining work** - Add unchecked items to `docs/TASKS.md` for anything that needs follow-up
 2. **Run quality gates** (if code changed) - Tests, linters, builds
-3. **Update issue status** - Close finished work, update in-progress items
+3. **Update the checklist** - Check off finished work, leave in-progress items unchecked
 4. **PUSH TO REMOTE** - This is MANDATORY:
    ```bash
    git pull --rebase
-   bd sync
    git push
    git status  # MUST show "up to date with origin"
    ```
@@ -54,41 +63,9 @@ The shell creates a legacy `lib -> api` symlink; the client uses
 7. **Hand off** - Provide context for next session
 
 **CRITICAL RULES:**
+- ALWAYS commit after making a requested change - do not wait to be asked
 - Work is NOT complete until `git push` succeeds
 - ALWAYS commit and push after completing a task - do not wait to be asked
 - NEVER stop before pushing - that leaves work stranded locally
 - NEVER say "ready to push when you are" - YOU must push
 - If push fails, resolve and retry until it succeeds
-
-
-<!-- bv-agent-instructions-v1 -->
-
----
-
-## Beads Workflow Integration
-
-This project uses [beads_viewer](https://github.com/Dicklesworthstone/beads_viewer) for issue tracking. Issues are stored in `.beads/` and tracked in git.
-
-### Additional Commands
-
-```bash
-cd api && npm run build && npm test
-cd api && npm run test:e2e     # requires a running API on port 3000
-cd client && npm run build && npm run test:unit
-cd client && npm run lint
-```
-
-## Conventions
-
-- Put tunable constants in `api/config/*`; document new environment variables.
-- Use typed errors from `api/utils/Errors.ts`.
-- Keep `api/spec/api.yml`, controllers, and tests in sync.
-- The client uses `@lgm/shared-types`, not backend models through `lib/`.
-- Prefer extending the existing Mocha/Vitest suites over adding frameworks.
-
-## Finishing Work
-
-1. Run the relevant build, test, and lint commands.
-2. Update `ROADMAP.md` and `docs/ARCHITECTURE.md` if priorities or architecture
-   changed.
-3. Commit and push only when the user explicitly asks.
