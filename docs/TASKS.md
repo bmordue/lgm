@@ -1,4 +1,40 @@
-# Outstanding Tasks
+# Task Tracking — Migrated to Vikunja
+
+**Task tracking for LGM has been moved to a self-hosted Vikunja instance.**
+
+## 📍 Vikunja Project
+
+- **URL**: https://vik.06032307.xyz/projects/4
+- **Instance**: https://vik.06032307.xyz
+- **Project**: LGM (ID: 4)
+
+All outstanding tasks from this file and `ROADMAP.md` have been migrated to Vikunja with labels for:
+- **Area**: `area:api`, `area:client`, `area:infra`, `area:docs`
+- **Priority**: `priority:high`, `priority:medium`, `priority:low`
+- **Type**: `type:feature`, `type:bug`, `type:tech-debt`, `type:test`
+
+## 🔗 Quick Links
+
+- [All Tasks](https://vik.06032307.xyz/projects/4/tasks)
+- [Kanban Board](https://vik.06032307.xyz/projects/4/kanban)
+- [Labels](https://vik.06032307.xyz/projects/4/labels)
+
+## 📝 For Contributors
+
+Vikunja is now the **single source of truth** for task status. This file is kept as a historical reference and pointer.
+
+- View and update task status in the Vikunja UI
+- Use the Kanban board for workflow (Backlog → In Progress → Done)
+- Filter by labels to find relevant work
+- Non-developers can also access the board via the web UI
+
+---
+
+*Migration completed on 2026-12-07. Original checklist content preserved below for reference.*
+
+---
+
+# Historical Reference: Outstanding Tasks (Pre-Migration)
 
 This checklist replaces the old **beads** (`bd`) issue tracker, which has been removed from the project. It lists the work that was previously tracked as beads, reconciled against the current codebase.
 

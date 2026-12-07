@@ -20,3 +20,4 @@ client/test-results/
 # local tooling config and caches
 .direnv/
 .qwen/
+secrets/

@@ -3,7 +3,9 @@
 LGM is a turn-based strategy game with a TypeScript/Express API and a Vue 3
 client.
 Use the Nix shell for a consistent Node.js 24 environment.
-Outstanding work is tracked in a simple Markdown checklist at [`docs/TASKS.md`](docs/TASKS.md).
+Outstanding work is tracked in **Vikunja** (self-hosted):
+- **Project**: https://vik.06032307.xyz/projects/4
+- All tasks from `docs/TASKS.md` and `ROADMAP.md` are migrated there with labels
 
 ## Sources of Truth
 
@@ -18,13 +20,18 @@ existing files instead.
 
 ## Task Tracking
 
-[ROADMAP.md](ROADMAP.md) is the single backlog. Move completed work to its
-`Shipped` section and add newly discovered work under `Next` or `Later`. Do not
-introduce a separate issue tracker or generated task files.
+**Vikunja is now the single source of truth for tasks.**
+- Project: https://vik.06032307.xyz/projects/4
+- Use the Kanban board (Backlog → In Progress → Done)
+- Filter by labels: `area:*`, `priority:*`, `type:*`
+- `ROADMAP.md` remains as a high-level priority document
+- `docs/TASKS.md` is now a pointer file with historical reference
 
-- Review [`docs/TASKS.md`](docs/TASKS.md) and pick an unchecked task.
-- Mark it as in progress by note in your working context (do not check it off until the work and its quality gates are complete).
-- When a task is finished, check it off in `docs/TASKS.md` and add any follow-up work as new unchecked items.
+**Workflow:**
+1. Pick a task from the Vikunja Kanban board (Backlog column)
+2. Move it to In Progress
+3. When finished, move to Done and update any related documentation
+4. Add newly discovered work as new tasks in Vikunja with appropriate labels
 
 ## Development Environment
 

@@ -98,53 +98,19 @@ See **[docs/auth.md](docs/auth.md)** for the full deployment topology, nginx con
 
 ## 🛣️ Development Roadmap & Task Tracking
 
-Outstanding work is tracked in a simple checklist: **[docs/TASKS.md](docs/TASKS.md)**.
+Task tracking has been migrated to Vikunja (self-hosted at https://vik.06032307.xyz):
+
+- **Project**: [LGM](https://vik.06032307.xyz/projects/4)
+- All tasks from `docs/TASKS.md` and `ROADMAP.md` are now in Vikunja with labels for area, priority, and type
+- Kanban board available in the Vikunja UI for workflow management
 
 ### Documentation
 
-- **[Outstanding Tasks](docs/TASKS.md)** - Checklist of remaining work
-- **[ROADMAP.md](ROADMAP.md)** - High-level development priorities (historical reference)
+- **[ROADMAP.md](ROADMAP.md)** - High-level development priorities
 - **[AGENTS.md](AGENTS.md)** - Guide for AI coding agents
 - **[PLAYER_MANAGEMENT_IMPLEMENTATION_PLAN.md](docs/features/PLAYER_MANAGEMENT_IMPLEMENTATION_PLAN.md)** - Detailed feature planning
 
-# TODO
-
-## Joining Games
-
-- **Limit number of players in a game:** Implemented (currently hardcoded to 4 per game).
-- **Owner sets player limit when game is created:** Not implemented. Player limit is global.
-- **Cannot join twice with the same user session/username in the same game:** Implemented.
-- **User session may be joined to many games:** Possible. The system does not restrict a user from joining multiple different games.
-
-## Game World
-
-- **API to get state of the world for a given turn (for a specific player):**
-  - The client application expects an endpoint like `GET /games/{gameId}/players/{playerId}` which would return the current game state (world, turn, etc.) for that player.
-  - The backend service `GameService.turnResults` provides results of a completed turn, but a dedicated endpoint to fetch the full current game state for a player (as if they just joined or are refreshing) would be beneficial for the client.
-
-### Documentation
-
-- **[ROADMAP.md](ROADMAP.md)** - High-level development priorities (historical reference)
-- **[AGENTS.md](AGENTS.md)** - Guide for AI coding agents using beads
-- **[PLAYER_MANAGEMENT_IMPLEMENTATION_PLAN.md](docs/features/PLAYER_MANAGEMENT_IMPLEMENTATION_PLAN.md)** - Detailed feature planning
-
-# TODO
-
-## Joining Games
-
-- **Limit number of players in a game:** Implemented (currently hardcoded to 4 per game).
-- **Owner sets player limit when game is created:** Not implemented. Player limit is global.
-- **Cannot join twice with the same user session/username in the same game:** Implemented.
-- **User session may be joined to many games:** Possible. The system does not restrict a user from joining multiple different games.
-
-## Game World
-
-- **API to get state of the world for a given turn (for a specific player):**
-  - The client application expects an endpoint like `GET /games/{gameId}/players/{playerId}` which would return the current game state (world, turn, etc.) for that player.
-  - The backend service `GameService.turnResults` provides results of a completed turn, but a dedicated endpoint to fetch the full current game state for a player (as if they just joined or are refreshing) would be beneficial for the client.
-
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#known-technical-debt) for known
-technical debt.
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#known-technical-debt) for known technical debt.
 
 ## Current Status
 
