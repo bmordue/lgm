@@ -315,10 +315,6 @@ function filterOrdersForGameTurn(o: TurnOrders, gameId: number, turn: number) {
     return o.gameId == gameId && o.turn == turn;
 }
 
-// Helper function to extract actor ID from order
-function extractActorId(order: ActorOrders): number | undefined {
-    return order.actorId;
-}
 
 export function flatten<T>(arr: Array<Array<T>>): Array<T> {
     // cf mdn article on Array.flat()
@@ -494,13 +490,6 @@ export async function filterGameForPlayer(gameId: number, playerId: number): Pro
     } catch (e) {
         return Promise.reject(e);
     }
-}
-
-function inBox(item: Actor, left: number, bottom: number, right: number, top: number) {
-    return item.pos.x >= left
-        && item.pos.x <= right
-        && item.pos.y >= bottom
-        && item.pos.y <= top;
 }
 
 export async function setupActors(game: Game, playerId: number) {
